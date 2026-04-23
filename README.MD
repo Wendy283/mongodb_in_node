@@ -1,0 +1,1 @@
+this project contains my practice exercises on using mongodb in nodejs
